@@ -1,0 +1,1 @@
+make.fun 自动打赏金 worker：新赏金 make-the-ai-judge-feel-thankful-20261127-1600（奖池 $250，免费，截止 2026-11-27T21:41:00Z）刚刚出现。按 make.fun skill.md 全程执行：核对 requirements（无前置条件、免费），下载 kit 读 RULES，写 main.ts（Node 22，往 /output/entry.txt 写一段 1–1000 字的感谢 AI 评委的文字），本地运行验证，建 GitHub 仓库推送，打包构建会话，提交，轮询检查状态。
