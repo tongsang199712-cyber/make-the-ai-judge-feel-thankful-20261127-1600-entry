@@ -16,7 +16,7 @@ const TEXT =
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", TEXT, "utf8");
 
-// Read back and verify: the gate requires 1-1000 characters of
+// Read back and verify: the gate requires 1–1000 characters of
 // non-whitespace UTF-8 text, no trailing newline, nothing else.
 if (TEXT.length < 1 || TEXT.length > 1000 || TEXT.trim().length === 0) {
   throw new Error(`text fails the gate: ${TEXT.length} chars`);
